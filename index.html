@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIET HAUS Restaurant – Die Küche aus Vietnam · Aachen-Richterich</title>
+  <meta name="description" content="Viethaus Restaurant am Rathausplatz 5 in Aachen-Richterich: Authentische vietnamesische Küche von Küchenchef Tuan Nguyen, wechselnder Mittagstisch, Feiern & Catering. Jetzt Tisch reservieren: 0241 / 55 97 96 70.">
+  <!-- Tailwind CSS für responsives Layout -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            crimson: '#7E191B',
+            crimsonDark: '#5C1113',
+            crimsonLight: '#9A2427',
+            gold: '#B8860B',
+            goldWarm: '#C99A2E',
+            ivory: '#FAF6EF',
+            ivorySand: '#F2EBE0',
+            espresso: '#1F1A17'
+          },
+          fontFamily: {
+            serif: ['Georgia', '"Palatino Linotype"', '"Book Antiqua"', 'Palatino', 'serif'],
+            sans: ['-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Subtile Papier- & Leinentextur ohne externe Assets */
+    .bg-ivory-paper {
+      background-color: #FAF6EF;
+      background-image: radial-gradient(rgba(126, 25, 27, 0.035) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+
+    .bg-crimson-velvet {
+      background-color: #5C1113;
+      background-image:
+        radial-gradient(circle at 18% 20%, rgba(201, 154, 46, 0.16) 0%, transparent 48%),
+        radial-gradient(circle at 85% 80%, rgba(31, 26, 23, 0.65) 0%, transparent 55%);
+    }
+
+    .bg-espresso-warm {
+      background-color: #1F1A17;
+      background-image:
+        radial-gradient(circle at 85% 18%, rgba(126, 25, 27, 0.35) 0%, transparent 52%),
+        radial-gradient(circle at 15% 88%, rgba(184, 134, 11, 0.12) 0%, transparent 45%);
+    }
+
+    /* Fallback-Rahmen falls lokale Bilddateien noch nicht im selben Verzeichnis liegen */
+    .photo-frame {
+      background: linear-gradient(135deg, #5C1113 0%, #7E191B 55%, #3B1213 100%);
+    }
+  </style>
+</head>
+<body class="bg-ivory-paper text-espresso font-sans antialiased selection:bg-crimson/20 selection:text-crimsonDark">
+
+  <!-- ==================== 1. STICKY NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-gold/35 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Wortmarke VIET HAUS im Stil der goldenen Leuchtschrift -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+          <div class="px-3 py-1.5 rounded-xl bg-crimsonDark border border-goldWarm/70 shadow-inner">
+            <span class="font-serif text-base sm:text-lg font-bold tracking-[0.14em] text-goldWarm">VIET HAUS</span>
+          </div>
+          <div class="hidden sm:block">
+            <span class="block font-serif text-sm font-bold text-espresso tracking-wide">Vietnam Restaurant</span>
+            <span class="block text-[11px] uppercase tracking-[0.18em] text-crimson font-semibold">Aachen-Richterich</span>
+          </div>
+        </a>
+
+        <!-- Desktop-Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-espresso/85" aria-label="Hauptnavigation">
+          <a href="#ueber-uns" class="hover:text-crimson transition-colors py-2">Über uns</a>
+          <a href="#spezialitaeten" class="hover:text-crimson transition-colors py-2">Spezialitäten &amp; Mittagstisch</a>
+          <a href="#services" class="hover:text-crimson transition-colors py-2">Feiern &amp; Service</a>
+          <a href="#presse-gaeste" class="hover:text-crimson transition-colors py-2">Presse &amp; Gäste</a>
+          <a href="#kontakt" class="hover:text-crimson transition-colors py-2">Kontakt &amp; Öffnungszeiten</a>
+        </nav>
+
+        <!-- Rechte CTA-Aktion + Mobile Menü Button -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <a
+            href="#kontakt"
+            class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl bg-crimson hover:bg-crimsonDark text-ivory border border-goldWarm/50 font-semibold text-xs sm:text-sm tracking-wide transition-all shadow-sm"
+          >
+            <svg class="w-4 h-4 text-goldWarm shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+            </svg>
+            <span>Tisch reservieren</span>
+          </a>
+
+          <button
+            type="button"
+            id="mobileNavBtn"
+            onclick="toggleMobileNav()"
+            class="lg:hidden p-2.5 rounded-xl border border-espresso/15 text-espresso hover:border-crimson hover:text-crimson"
+            aria-expanded="false"
+            aria-controls="mobileNavDrawer"
+            aria-label="Menü öffnen"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <nav id="mobileNavDrawer" class="hidden lg:hidden pb-4 pt-2 border-t border-gold/25 flex flex-col gap-1 text-sm" aria-label="Mobile Navigation">
+        <a href="#ueber-uns" onclick="closeMobileNav()" class="px-3 py-2.5 rounded-xl hover:bg-ivorySand text-espresso hover:text-crimson font-medium">Über uns</a>
+        <a href="#spezialitaeten" onclick="closeMobileNav()" class="px-3 py-2.5 rounded-xl hover:bg-ivorySand text-espresso hover:text-crimson font-medium">Spezialitäten &amp; Mittagstisch</a>
+        <a href="#services" onclick="closeMobileNav()" class="px-3 py-2.5 rounded-xl hover:bg-ivorySand text-espresso hover:text-crimson font-medium">Feiern &amp; Service</a>
+        <a href="#presse-gaeste" onclick="closeMobileNav()" class="px-3 py-2.5 rounded-xl hover:bg-ivorySand text-espresso hover:text-crimson font-medium">Presse &amp; Gäste</a>
+        <a href="#kontakt" onclick="closeMobileNav()" class="px-3 py-2.5 rounded-xl hover:bg-ivorySand text-espresso hover:text-crimson font-medium">Kontakt &amp; Öffnungszeiten</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO-SEKTION ==================== -->
+  <section id="top" class="py-12 sm:py-16 lg:py-20 border-b border-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Linke Hero-Spalte (6 Spalten) -->
+        <div class="lg:col-span-6 space-y-6">
+          <!-- Live-Öffnungszeiten-Badge -->
+          <div class="inline-flex flex-wrap items-center gap-2.5 px-3.5 py-2 rounded-xl bg-ivorySand border border-gold/45 text-xs sm:text-sm">
+            <span id="statusDot" class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+            <span id="statusText" class="font-semibold text-espresso">Öffnungszeiten werden geladen…</span>
+          </div>
+
+          <div class="space-y-3">
+            <p class="text-xs uppercase tracking-[0.22em] text-crimson font-bold">
+              Seit 2009 am Rathausplatz in Richterich
+            </p>
+            <h1 class="font-serif text-3xl sm:text-5xl font-bold text-espresso leading-[1.14]">
+              Die Küche aus <span class="text-crimson">Vietnam</span>
+            </h1>
+          </div>
+
+          <p class="text-espresso/85 text-base sm:text-lg leading-relaxed">
+            In heller, moderner und familiärer Atmosphäre bereitet Küchenchef <strong>Tuan Nguyen</strong> für Sie leichte und authentische Gerichte aus unserer Heimat Vietnam zu – begleitet vom herzlichen Service durch <strong>Thanh Do</strong> und unser Team.
+          </p>
+
+          <!-- Primäre Hero-Aktionen -->
+          <div class="pt-1 flex flex-col sm:flex-row gap-3.5">
+            <a
+              href="tel:+4924155979670"
+              class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl bg-crimson hover:bg-crimsonDark text-ivory border border-goldWarm/50 font-bold text-sm sm:text-base shadow-md transition-all"
+            >
+              <svg class="w-5 h-5 text-goldWarm shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+              </svg>
+              <span>Tisch reservieren (0241 / 55 97 96 70)</span>
+            </a>
+
+            <a
+              href="#spezialitaeten"
+              class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white hover:bg-ivorySand text-espresso border border-gold/50 font-semibold text-sm sm:text-base transition-all"
+            >
+              <span>Spezialitäten entdecken</span>
+            </a>
+          </div>
+
+          <p class="text-xs text-espresso/65">
+            Di–So 11:00–15:00 &amp; 17:30–23:00 Uhr · Montag Ruhetag (außer Feiertage) · Rathausplatz 5, 52072 Aachen
+          </p>
+        </div>
+
+        <!-- Rechte Hero-Spalte (6 Spalten): Echtes Außenfoto IMG_3200.jpg -->
+        <div class="lg:col-span-6">
+          <figure class="rounded-3xl overflow-hidden border-2 border-gold/60 shadow-xl bg-white">
+            <div class="photo-frame aspect-[4/3] w-full overflow-hidden">
+              <img
+                src="IMG_3200.jpg"
+                alt="Außenansicht des Viethaus Restaurants am Rathausplatz 5 in Aachen-Richterich mit roten Markisen, goldener Viet-Haus-Leuchtschrift und Sommer-Terrasse"
+                class="w-full h-full object-cover block"
+                onerror="this.style.opacity='0.2'"
+              >
+            </div>
+            <figcaption class="px-5 py-3.5 bg-crimsonDark text-ivory flex items-center justify-between gap-3 text-xs sm:text-sm border-t border-gold/40">
+              <span class="font-serif font-semibold text-goldWarm">Rathausplatz 5 · Sommer-Terrasse &amp; Gastraum</span>
+              <span class="text-ivory/80">Aachen-Richterich</span>
+            </figcaption>
+          </figure>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. ÜBER UNS ("DIE KÜCHE AUS VIETNAM") ==================== -->
+  <section id="ueber-uns" class="py-16 sm:py-24 border-b border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+        <!-- Linkes Innenraum-Foto IMG_3201.jpg (6 Spalten) -->
+        <div class="lg:col-span-6 order-2 lg:order-1">
+          <figure class="rounded-3xl overflow-hidden border-2 border-gold/55 shadow-lg bg-white">
+            <div class="photo-frame aspect-[4/3] w-full overflow-hidden">
+              <img
+                src="IMG_3201.jpg"
+                alt="Gemütlicher Gastraum im Viethaus Restaurant mit roten Akzenten, Buddha-Figuren, warmem Licht und festlich gedeckten Tischen"
+                class="w-full h-full object-cover block"
+                onerror="this.style.opacity='0.2'"
+              >
+            </div>
+            <figcaption class="px-5 py-3 bg-ivorySand text-espresso/80 text-xs sm:text-sm border-t border-gold/30 flex items-center justify-between">
+              <span class="font-serif font-semibold text-crimsonDark">Gemütliches Ambiente &amp; familiäre Gastfreundschaft</span>
+              <span>50 Sitzplätze</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Rechter Originaltext der Familie Do (6 Spalten) -->
+        <div class="lg:col-span-6 order-1 lg:order-2 space-y-6">
+          <div>
+            <span class="text-xs uppercase tracking-[0.22em] text-crimson font-bold">Über uns</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso mt-2">Die Küche aus Vietnam</h2>
+          </div>
+
+          <div class="rounded-3xl bg-white border border-gold/35 p-6 sm:p-8 shadow-sm space-y-4 text-espresso/90 text-base sm:text-lg leading-relaxed">
+            <p class="font-serif italic text-crimsonDark text-lg sm:text-xl">Verehrte Gäste,</p>
+            <p>
+              Willkommen in unserem Viethaus Restaurant. Wir möchten, dass Sie sich in einer hellen und modernen Umgebung wohl fühlen.
+            </p>
+            <p>
+              Unser Küchenchef <strong>Tuan Nguyen</strong> bereitet für Sie leichte und authentische Gerichte aus unserer Heimat Vietnam zu. <strong>Thanh Do</strong> ist für den liebenswerten Service verantwortlich.
+            </p>
+            <p>
+              Aus dem Keller kommen nicht nur gepflegte Biere, sondern auch ausgesuchte Weine mit einem perfekten Preis-Genussverhältnis.
+            </p>
+            <div class="pt-2 border-t border-gold/25">
+              <p class="font-serif font-bold text-espresso">Guten Appetit!</p>
+              <p class="font-serif italic text-crimson font-semibold">Ihre Familie Do</p>
+            </div>
+          </div>
+
+          <!-- Drei klare Fakten-Karten -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+            <div class="rounded-2xl bg-ivorySand border border-gold/35 p-4">
+              <p class="font-serif font-bold text-crimsonDark text-sm sm:text-base">50 Sitzplätze &amp; Sommer-Terrasse</p>
+              <p class="text-xs text-espresso/75 mt-1">Drinnen wie draußen entspannt genießen.</p>
+            </div>
+            <div class="rounded-2xl bg-ivorySand border border-gold/35 p-4">
+              <p class="font-serif font-bold text-crimsonDark text-sm sm:text-base">Frisch &amp; ohne Geschmacksverstärker</p>
+              <p class="text-xs text-espresso/75 mt-1">Frisches Gemüse &amp; Kräuter, auf Wunsch mild bis pikant.</p>
+            </div>
+            <div class="rounded-2xl bg-ivorySand border border-gold/35 p-4">
+              <p class="font-serif font-bold text-crimsonDark text-sm sm:text-base">Persönlicher Familienbetrieb</p>
+              <p class="text-xs text-espresso/75 mt-1">Herzlicher Empfang durch Familie Do seit 2009.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. AKTUELLES & KULINARISCHE HIGHLIGHTS ==================== -->
+  <section id="spezialitaeten" class="py-16 sm:py-24 border-b border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs uppercase tracking-[0.22em] text-crimson font-bold">Aktuelles &amp; Empfehlungen</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso mt-2">Kreationen aus der Küche von Tuan Nguyen</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+        <!-- Linke Spalte: Originaler Aktuelles-Text + die 3 hervorgehobenen Kreationen (7 Spalten) -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="rounded-3xl bg-white border border-gold/35 p-6 sm:p-8 shadow-sm space-y-4 text-espresso/85 text-base leading-relaxed">
+            <p class="font-serif font-bold text-crimsonDark text-lg">Liebe Gäste,</p>
+            <p>
+              wir und unser Team möchten uns bei Ihnen mit neuen Kreationen für drei erfolgreiche Jahre bedanken. In Zusammenarbeit mit unserem Chefkoch <strong>Hr. Tuan Nguyen</strong> haben wir anlässlich der bevorstehenden Winterzeit viele neue traditionelle Köstlichkeiten für Sie zusammengestellt.
+            </p>
+            <p>
+              Wir heißen Sie recht herzlich willkommen und laden Sie ein, unser Ambiente zu genießen und sich von uns kulinarisch verwöhnen zu lassen.
+            </p>
+          </div>
+
+          <!-- Die 3 Signature-Kreationen -->
+          <div class="space-y-4">
+            <article class="rounded-2xl bg-white border-l-4 border-l-crimson border border-gold/35 p-5 sm:p-6 shadow-sm">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-espresso">Goi Cuon Tom</h3>
+                <span class="px-2.5 py-0.5 rounded-lg bg-ivorySand text-crimsonDark text-xs font-semibold">Vorspeise</span>
+              </div>
+              <p class="text-sm sm:text-base text-espresso/80 mt-2 leading-relaxed">
+                Frische Frühlingsrolle mit Salat, Garnelen (oder ohne), frischen Kräutern und Hoi-Sin-Soße.
+              </p>
+            </article>
+
+            <article class="rounded-2xl bg-white border-l-4 border-l-gold border border-gold/35 p-5 sm:p-6 shadow-sm">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-espresso">Viethaus-Spezialität</h3>
+                <span class="px-2.5 py-0.5 rounded-lg bg-crimson/10 text-crimsonDark text-xs font-semibold">Empfehlung des Hauses</span>
+              </div>
+              <p class="text-sm sm:text-base text-espresso/80 mt-2 leading-relaxed">
+                Knusprige Ente auf Hähnchenfilet und Rindfleisch mit frischem Gemüse in spezieller Soße.
+              </p>
+            </article>
+
+            <article class="rounded-2xl bg-white border-l-4 border-l-crimson border border-gold/35 p-5 sm:p-6 shadow-sm">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-espresso">Ga Nuong – Vit Erdnuss</h3>
+                <span class="px-2.5 py-0.5 rounded-lg bg-ivorySand text-crimsonDark text-xs font-semibold">Pikant</span>
+              </div>
+              <p class="text-sm sm:text-base text-espresso/80 mt-2 leading-relaxed">
+                Knusprige Ente &amp; knuspriges Hähnchenfilet mit Kokosnussmilch, Gemüse und Erdnuss-Sauce, pikant.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Rechte Spalte: Gericht-Foto IMG_3198.jpg + Mittagstisch- & Transparenz-Karte (5 Spalten) -->
+        <div class="lg:col-span-5 space-y-6">
+          <figure class="rounded-3xl overflow-hidden border-2 border-gold/55 shadow-lg bg-white">
+            <div class="photo-frame aspect-[4/3] w-full overflow-hidden">
+              <img
+                src="IMG_3198.jpg"
+                alt="Knusprige Ente aus dem Viethaus mit frischem Gemüse, Duftreis und lila Orchidee angerichtet"
+                class="w-full h-full object-cover block"
+                onerror="this.style.opacity='0.2'"
+              >
+            </div>
+            <figcaption class="px-5 py-3 bg-ivorySand text-espresso/80 text-xs sm:text-sm border-t border-gold/30">
+              <strong class="font-serif text-crimsonDark">Frisch angerichtet:</strong> Knusprige Ente mit Gemüse, Duftreis &amp; Orchidee
+            </figcaption>
+          </figure>
+
+          <!-- Mittagstisch & Transparenz-Hinweis -->
+          <div class="rounded-3xl bg-crimson-velvet text-ivory border border-goldWarm/50 p-6 sm:p-7 shadow-lg space-y-4">
+            <span class="inline-block px-3 py-1 rounded-lg bg-goldWarm/20 border border-goldWarm/50 text-goldWarm text-xs uppercase tracking-wider font-bold">
+              Dienstag bis Freitag
+            </span>
+            <h3 class="font-serif text-2xl font-bold text-ivory">Wechselnder Mittagstisch bis 15 Uhr</h3>
+            <p class="text-sm sm:text-base text-ivory/85 leading-relaxed">
+              Dienstag bis Freitag servieren wir Ihnen bis 15:00 Uhr unseren wechselnden Mittagstisch (<em>Viethaus-Speisekarte.pdf</em>) – frisch zubereitet, schnell serviert und ideal für Ihre Mittagspause in Richterich.
+            </p>
+            <div class="pt-3 border-t border-ivory/15 text-xs text-ivory/75 space-y-1.5">
+              <p><strong>Preise &amp; Allergene:</strong> Unsere aktuelle Gesamtkarte mit allen Endpreisen (inkl. MwSt.) sowie der vollständigen Allergen- und Zusatzstoff-Übersicht liegt jederzeit im Restaurant für Sie bereit; unser Service berät Sie gerne persönlich.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. SERVICES & FEIERN ("DER KUNDE BLEIBT KÖNIG") ==================== -->
+  <section id="services" class="py-16 sm:py-24 border-b border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-white border border-gold/40 p-7 sm:p-10 lg:p-12 shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+
+          <!-- Originaltext Services (7 Spalten) -->
+          <div class="lg:col-span-7 space-y-5">
+            <div>
+              <span class="text-xs uppercase tracking-[0.22em] text-crimson font-bold">Services &amp; Veranstaltungen</span>
+              <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso mt-2">Der Kunde bleibt König</h2>
+            </div>
+
+            <div class="space-y-4 text-espresso/85 text-base sm:text-lg leading-relaxed">
+              <p>
+                Beehren Sie uns mit Ihrem Besuch. Sie werden erstaunt sein, wie gut das schmeckt! Auf <strong>50 Plätzen</strong> servieren wir in familiärer Atmosphäre mit gemütlichem Ambiente die Vielfalt der authentischen vietnamesischen Küche.
+              </p>
+              <p>
+                Dienstag bis Freitag gibt es einen wechselnden Mittagstisch bis 15 Uhr.
+              </p>
+              <p>
+                Ob <strong>Hochzeit, Taufe, Geburtstag, Familienfeier oder jegliche andere Veranstaltungen</strong> – alles ist im Viethaus Restaurant möglich. Wir stellen Ihnen ein individuelles Catering-Konzept vor, mit dem Sie zu jedem Anlass einen Volltreffer landen.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-3.5 py-1.5 rounded-xl bg-ivorySand border border-gold/35 text-xs sm:text-sm font-semibold text-espresso">Hochzeit &amp; Taufe</span>
+              <span class="px-3.5 py-1.5 rounded-xl bg-ivorySand border border-gold/35 text-xs sm:text-sm font-semibold text-espresso">Geburtstag &amp; Jubiläum</span>
+              <span class="px-3.5 py-1.5 rounded-xl bg-ivorySand border border-gold/35 text-xs sm:text-sm font-semibold text-espresso">Firmen- &amp; Weihnachtsfeiern</span>
+              <span class="px-3.5 py-1.5 rounded-xl bg-ivorySand border border-gold/35 text-xs sm:text-sm font-semibold text-espresso">Individuelles Catering</span>
+            </div>
+          </div>
+
+          <!-- Direkte Rückruf- & Reservierungs-Box (5 Spalten) -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl bg-ivorySand border border-gold/45 p-6 sm:p-8 space-y-5">
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-crimsonDark">Möchten Sie einen Tisch reservieren oder eine Feier planen?</h3>
+              <p class="text-sm text-espresso/80 leading-relaxed">
+                Rufen Sie uns direkt an oder senden Sie uns eine E-Mail – wir beraten Sie persönlich und rufen Sie gerne zurück.
+              </p>
+
+              <div class="space-y-2.5 text-sm">
+                <a href="tel:+4924155979670" class="flex items-center justify-between p-3.5 rounded-2xl bg-crimson hover:bg-crimsonDark text-ivory font-bold transition-colors">
+                  <span>Festnetz Restaurant</span>
+                  <span class="text-goldWarm">0 241 / 55 97 96 70</span>
+                </a>
+                <a href="tel:+4915234055669" class="flex items-center justify-between p-3.5 rounded-2xl bg-white hover:bg-ivory border border-gold/40 text-espresso font-bold transition-colors">
+                  <span>Mobil</span>
+                  <span class="text-crimsonDark">0 152 / 340 55 669</span>
+                </a>
+                <a href="mailto:info@viethaus-restaurant.de" class="flex items-center justify-between p-3.5 rounded-2xl bg-white hover:bg-ivory border border-gold/40 text-espresso font-semibold transition-colors">
+                  <span>E-Mail</span>
+                  <span class="text-crimsonDark underline underline-offset-2">info@viethaus-restaurant.de</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. PRESSE & GÄSTEBUCH-ARCHIV ==================== -->
+  <section id="presse-gaeste" class="py-16 sm:py-24 border-b border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+      <!-- 6A. WIR IN DER PRESSE -->
+      <div>
+        <div class="max-w-2xl mb-8">
+          <span class="text-xs uppercase tracking-[0.22em] text-crimson font-bold">Pressestimmen</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso mt-2">Wir in der Presse</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <article class="rounded-3xl bg-white border border-gold/40 p-7 sm:p-8 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 text-xs uppercase tracking-wider text-crimson font-bold mb-3">
+                <span>Klenkes Stadtmagazin Aachen | Euregio</span>
+                <span class="text-espresso/60">Dezember 2009</span>
+              </div>
+              <blockquote class="font-serif italic text-espresso/90 text-base sm:text-lg leading-relaxed">
+                „Im Sommer eröffnete das Viethaus am Rathausplatz in Richterich. Zeit für einen Ausflug, den Exotikfaktor im Aachener Norden zu erkunden. Das Ambiente des Restaurants ist unaufdringlich und modern …“
+              </blockquote>
+            </div>
+          </article>
+
+          <article class="rounded-3xl bg-white border border-gold/40 p-7 sm:p-8 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 text-xs uppercase tracking-wider text-crimson font-bold mb-3">
+                <span>Aachener Nachrichten</span>
+                <span class="text-espresso/60">18.09.2009</span>
+              </div>
+              <blockquote class="font-serif italic text-espresso/90 text-base sm:text-lg leading-relaxed">
+                „Aachen. Lange Zeit ein gutbürgerliches Restaurant, nun der vietnamesischen Küche verpflichtet. In Aachen-Laurensberg hat vor kurzem das Restaurant Viethaus der Familie Do eröffnet. Küchenchef Tuan Nguyen kocht hier …“
+              </blockquote>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- 6B. GÄSTEBUCH-ARCHIV (KURATIERTE HIGHLIGHTS + VOLLSTÄNDIGES, DURCHSUCHBARES ARCHIV 2011–2015) -->
+      <div class="space-y-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+          <div>
+            <span class="text-xs uppercase tracking-[0.22em] text-crimson font-bold">Stimmen unserer Gäste</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso mt-2">Gästebuch &amp; Erinnerungen</h2>
+            <p class="text-espresso/75 text-sm sm:text-base mt-2 max-w-2xl">
+              Seit der Eröffnung haben uns zahlreiche Stammgäste aus Aachen, der Euregio und darüber hinaus ihre Eindrücke hinterlassen.
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onclick="toggleNewGuestbookForm()"
+            class="self-start lg:self-auto inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-ivorySand hover:bg-gold/20 border border-gold/50 text-espresso font-bold text-sm transition-colors"
+          >
+            <span>Neuen Gästebuch-Eintrag verfassen</span>
+          </button>
+        </div>
+
+        <!-- Aufklappbares Formular für einen neuen Gästebuch-Eintrag -->
+        <div id="newGuestbookPanel" class="hidden rounded-3xl bg-white border border-gold/45 p-6 sm:p-8 shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-serif text-xl font-bold text-crimsonDark">Ihr Eintrag für das Viethaus-Gästebuch</h3>
+            <button type="button" onclick="toggleNewGuestbookForm()" class="text-xs text-espresso/60 hover:text-crimson underline">Schließen</button>
+          </div>
+          <form onsubmit="submitGuestbookEntry(event)" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="gbAuthor" class="block text-xs font-bold uppercase tracking-wider text-espresso/75 mb-1">Ihr Name *</label>
+                <input type="text" id="gbAuthor" required placeholder="z. B. Familie Weber" class="w-full px-4 py-2.5 rounded-xl bg-ivory border border-espresso/15 text-sm focus:outline-none focus:border-crimson">
+              </div>
+              <div>
+                <label for="gbCity" class="block text-xs font-bold uppercase tracking-wider text-espresso/75 mb-1">Wohnort (optional)</label>
+                <input type="text" id="gbCity" placeholder="z. B. Aachen" class="w-full px-4 py-2.5 rounded-xl bg-ivory border border-espresso/15 text-sm focus:outline-none focus:border-crimson">
+              </div>
+            </div>
+            <div>
+              <label for="gbMessage" class="block text-xs font-bold uppercase tracking-wider text-espresso/75 mb-1">Ihre Nachricht an Familie Do *</label>
+              <textarea id="gbMessage" rows="3" required placeholder="Wie hat es Ihnen im Viethaus geschmeckt?" class="w-full px-4 py-2.5 rounded-xl bg-ivory border border-espresso/15 text-sm focus:outline-none focus:border-crimson"></textarea>
+            </div>
+            <div id="gbFeedback" class="hidden rounded-xl p-3 text-xs font-semibold bg-ivorySand text-crimsonDark border border-gold/40"></div>
+            <div class="flex flex-wrap gap-3">
+              <button type="submit" class="px-5 py-3 rounded-xl bg-crimson hover:bg-crimsonDark text-ivory font-bold text-sm transition-colors">
+                Per E-Mail an das Viethaus senden
+              </button>
+              <button type="button" onclick="addLocalGuestbookPreview()" class="px-5 py-3 rounded-xl bg-ivorySand hover:bg-gold/20 border border-gold/40 text-espresso font-semibold text-sm transition-colors">
+                Direkt in der Vorschau anzeigen
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Kuratierte Top-Bewertungen (3 Karten auf einen Blick) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="rounded-3xl bg-white border border-gold/35 p-6 shadow-sm flex flex-col justify-between">
+            <p class="text-sm sm:text-base text-espresso/85 italic leading-relaxed">
+              „Frische authentische Küche ohne Geschmacksverstärker, liebevoll angerichtet, hohe Qualität, modernes Ambiente, sehr freundliche Bedienung, sehr leckere Vorspeisen (frisch gemacht) – gerne wieder!“
+            </p>
+            <div class="mt-5 pt-3 border-t border-gold/20 flex items-center justify-between text-xs">
+              <strong class="font-serif text-crimsonDark">Da Rulez D · Köln</strong>
+              <span class="text-espresso/55">26. Januar 2015</span>
+            </div>
+          </article>
+
+          <article class="rounded-3xl bg-white border border-gold/35 p-6 shadow-sm flex flex-col justify-between">
+            <p class="text-sm sm:text-base text-espresso/85 italic leading-relaxed">
+              „Hervorragendes Preis-Leistungsverhältnis. Sehr freundliches Personal. Dazu Stoffservietten an einem Dienstag! Dann noch heiße Erfrischungstüchlein! Und das Essen super garniert und natürlich super-lecker!“
+            </p>
+            <div class="mt-5 pt-3 border-t border-gold/20 flex items-center justify-between text-xs">
+              <strong class="font-serif text-crimsonDark">Helmut</strong>
+              <span class="text-espresso/55">14. Oktober 2014</span>
+            </div>
+          </article>
+
+          <article class="rounded-3xl bg-white border border-gold/35 p-6 shadow-sm flex flex-col justify-between">
+            <p class="text-sm sm:text-base text-espresso/85 italic leading-relaxed">
+              „Am 30. November hatten wir mit 32 Kolleginnen und Kollegen unsere Weihnachtsfeier im Viet-Haus. Das Essen war absolut frisch zubereitet und sehr delikat. Insbesondere die gebratene Ente mit Curry-Sauce ist immer wieder ein Erlebnis.“
+            </p>
+            <div class="mt-5 pt-3 border-t border-gold/20 flex items-center justify-between text-xs">
+              <strong class="font-serif text-crimsonDark">Fa. Bosch Access Systems GmbH · Aachen</strong>
+              <span class="text-espresso/55">14. Dezember 2012</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Aufklappbares, durchsuchbares Gesamtarchiv aller 52 historischen Einträge (2011–2015) -->
+        <div class="rounded-3xl bg-ivorySand border border-gold/40 p-5 sm:p-7">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h3 class="font-serif text-lg sm:text-xl font-bold text-espresso">Archiv aus dem Gästebuch (2011–2015)</h3>
+              <p class="text-xs sm:text-sm text-espresso/75 mt-0.5">Alle <span id="gbTotalCount">52</span> historischen Gästebuch-Einträge im Originalwortlaut nachlesen oder durchsuchen.</p>
+            </div>
+
+            <button
+              type="button"
+              id="toggleArchiveBtn"
+              onclick="toggleGuestbookArchive()"
+              aria-expanded="false"
+              class="self-start sm:self-auto px-5 py-3 rounded-2xl bg-crimson hover:bg-crimsonDark text-ivory font-bold text-xs sm:text-sm transition-colors shadow-sm"
+            >
+              Alle Gästebuch-Einträge anzeigen
+            </button>
+          </div>
+
+          <!-- Ausklappbarer Archiv-Bereich -->
+          <div id="guestbookArchiveBody" class="hidden mt-6 pt-6 border-t border-gold/30 space-y-5">
+            <!-- Suchfeld & Jahresfilter -->
+            <div class="flex flex-col sm:flex-row gap-3 justify-between">
+              <div class="flex flex-wrap gap-1.5">
+                <button type="button" onclick="setArchiveYear('Alle')" data-year-btn="Alle" class="year-pill px-3 py-1.5 rounded-xl text-xs font-bold bg-crimson text-ivory">Alle Jahre</button>
+                <button type="button" onclick="setArchiveYear('2015')" data-year-btn="2015" class="year-pill px-3 py-1.5 rounded-xl text-xs font-semibold bg-white text-espresso border border-gold/35">2015</button>
+                <button type="button" onclick="setArchiveYear('2014')" data-year-btn="2014" class="year-pill px-3 py-1.5 rounded-xl text-xs font-semibold bg-white text-espresso border border-gold/35">2014</button>
+                <button type="button" onclick="setArchiveYear('2013')" data-year-btn="2013" class="year-pill px-3 py-1.5 rounded-xl text-xs font-semibold bg-white text-espresso border border-gold/35">2013</button>
+                <button type="button" onclick="setArchiveYear('2012')" data-year-btn="2012" class="year-pill px-3 py-1.5 rounded-xl text-xs font-semibold bg-white text-espresso border border-gold/35">2012</button>
+                <button type="button" onclick="setArchiveYear('2011')" data-year-btn="2011" class="year-pill px-3 py-1.5 rounded-xl text-xs font-semibold bg-white text-espresso border border-gold/35">2011</button>
+              </div>
+
+              <div class="w-full sm:w-72">
+                <label for="gbSearchInput" class="sr-only">Im Gästebuch suchen</label>
+                <input
+                  type="search"
+                  id="gbSearchInput"
+                  placeholder="Name, Ort oder Stichwort suchen…"
+                  oninput="onArchiveSearch(this.value)"
+                  class="w-full px-3.5 py-2 rounded-xl bg-white border border-gold/40 text-xs sm:text-sm focus:outline-none focus:border-crimson"
+                >
+              </div>
+            </div>
+
+            <div id="guestbookEntriesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4 max-h-[34rem] overflow-y-auto pr-1"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 7. KONTAKT, ÖFFNUNGSZEITEN & ANFAHRT ==================== -->
+  <section id="kontakt" class="py-16 sm:py-24 bg-espresso-warm text-ivory border-t border-gold/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs uppercase tracking-[0.22em] text-goldWarm font-bold">Besuchen Sie uns am Rathausplatz</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ivory mt-2">Kontakt, Öffnungszeiten &amp; Anfahrt</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Linke Spalte: Adresse, Telefon/Fax/Handy/E-Mail, ÖPNV & Öffnungszeiten (6 Spalten) -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="rounded-3xl bg-ivory/5 border border-gold/35 p-6 sm:p-8 space-y-6">
+            <div>
+              <span class="text-xs uppercase tracking-widest text-goldWarm font-bold">Anschrift &amp; Erreichbarkeit</span>
+              <h3 class="font-serif text-2xl font-bold text-ivory mt-1">Viethaus Restaurant</h3>
+              <p class="text-ivory/85 mt-1">Rathausplatz 5 · D-52072 Aachen</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+              <div class="p-4 rounded-2xl bg-espresso/75 border border-gold/25">
+                <span class="block text-xs uppercase tracking-wider text-goldWarm font-semibold">Telefon &amp; Mobil</span>
+                <a href="tel:+4924155979670" class="block font-serif text-base font-bold text-ivory hover:text-goldWarm mt-1">
+                  Tel.: 0 241 / 55 97 96 70
+                </a>
+                <a href="tel:+4915234055669" class="block text-ivory/85 hover:text-goldWarm mt-0.5">
+                  Handy: 0 152 / 340 55 669
+                </a>
+                <span class="block text-xs text-ivory/60 mt-0.5">Telefax: 0 241 / 55 97 96 72</span>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-espresso/75 border border-gold/25">
+                <span class="block text-xs uppercase tracking-wider text-goldWarm font-semibold">E-Mail &amp; Busverbindung</span>
+                <a href="mailto:info@viethaus-restaurant.de" class="block font-serif text-sm sm:text-base font-bold text-ivory hover:text-goldWarm mt-1 break-all">
+                  info@viethaus-restaurant.de
+                </a>
+                <p class="text-xs text-ivory/80 mt-2">
+                  <strong>ÖPNV:</strong> Bus 47, 27 · Haltestelle <em>Rathausplatz (Richterich)</em>
+                </p>
+              </div>
+            </div>
+
+            <!-- Öffnungszeiten-Tabelle -->
+            <div>
+              <h4 class="font-serif text-lg font-bold text-goldWarm mb-3">Öffnungszeiten</h4>
+              <table class="w-full text-left border-collapse text-sm">
+                <tbody class="divide-y divide-ivory/15">
+                  <tr>
+                    <th scope="row" class="py-2.5 font-medium text-ivory/80">Montag</th>
+                    <td class="py-2.5 text-right">
+                      <span class="inline-block px-2.5 py-0.5 rounded-lg bg-crimson/55 border border-goldWarm/40 text-ivory text-xs font-bold">
+                        Ruhetag (außer Feiertage)
+                      </span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-2.5 font-medium text-ivory/80">Dienstag – Sonntag</th>
+                    <td class="py-2.5 text-right font-semibold text-ivory">11:00 – 15:00 Uhr &amp; 17:30 – 23:00 Uhr</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-2.5 font-medium text-ivory/80">Mittagstisch (Di–Fr)</th>
+                    <td class="py-2.5 text-right font-semibold text-goldWarm">Wechselnde Karte bis 15:00 Uhr</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Ausgehende Karten-Links (kein Tracking-Iframe) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Viethaus+Restaurant+Rathausplatz+5+52072+Aachen"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-2xl bg-goldWarm hover:bg-gold text-espresso font-bold text-xs sm:text-sm transition-colors"
+              >
+                <span>Route in Google Maps ↗</span>
+              </a>
+              <a
+                href="https://www.openstreetmap.org/?mlat=50.8104&mlon=6.0598#map=17/50.8104/6.0598"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-2xl bg-ivory/10 hover:bg-ivory/15 text-ivory border border-gold/40 font-semibold text-xs sm:text-sm transition-colors"
+              >
+                <span>OpenStreetMap ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rechte Spalte: Datensparsames Kontakt- & Reservierungsformular (6 Spalten) -->
+        <div class="lg:col-span-6">
+          <form onsubmit="handleContactSubmit(event)" novalidate class="rounded-3xl bg-ivory text-espresso border border-gold/50 p-6 sm:p-8 shadow-xl space-y-4">
+            <div>
+              <span class="text-xs uppercase tracking-[0.2em] text-crimson font-bold">Reservierung &amp; Anfrage</span>
+              <h3 class="font-serif text-2xl font-bold text-espresso mt-1">Schreiben Sie uns</h3>
+              <p class="text-xs sm:text-sm text-espresso/75 mt-1">
+                Für Tischreservierungen, Feier- &amp; Catering-Anfragen oder einen Rückrufwunsch.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div>
+                <label for="contactName" class="block text-xs font-bold uppercase tracking-wider text-espresso/80 mb-1">Ihr Name *</label>
+                <input type="text" id="contactName" required placeholder="Vor- und Nachname" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-espresso/15 text-sm focus:outline-none focus:border-crimson">
+              </div>
+              <div>
+                <label for="contactPhone" class="block text-xs font-bold uppercase tracking-wider text-espresso/80 mb-1">Telefon für Rückruf *</label>
+                <input type="tel" id="contactPhone" required placeholder="z. B. 0241 / …" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-espresso/15 text-sm focus:outline-none focus:border-crimson">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+              <div>
+                <label for="contactDate" class="block text-xs font-bold uppercase tracking-wider text-espresso/80 mb-1">Datum</label>
+                <input type="date" id="contactDate" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-espresso/15 text-sm focus:outline-none focus:border-crimson">
+              </div>
+              <div>
+                <label for="contactTime" class="block text-xs font-bold uppercase tracking-wider text-espresso/80 mb-1">Uhrzeit</label>
+                <input type="text" id="contactTime" placeholder="z. B. 19:00 Uhr" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-espresso/15 text-sm focus:outline-none focus:border-crimson">
+              </div>
+              <div>
+                <label for="contactGuests" class="block text-xs font-bold uppercase tracking-wider text-espresso/80 mb-1">Personen</label>
+                <input type="text" id="contactGuests" placeholder="z. B. 4 Personen" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-espresso/15 text-sm focus:outline-none focus:border-crimson">
+              </div>
+            </div>
+
+            <div>
+              <label for="contactMessage" class="block text-xs font-bold uppercase tracking-wider text-espresso/80 mb-1">Ihre Nachricht / Wünsche *</label>
+              <textarea id="contactMessage" rows="3" required placeholder="Tischreservierung, Familienfeier, Catering-Anfrage oder Rückrufwunsch…" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-espresso/15 text-sm focus:outline-none focus:border-crimson"></textarea>
+            </div>
+
+            <div id="contactFeedback" class="hidden rounded-2xl p-3.5 text-xs sm:text-sm"></div>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-1">
+              <button
+                type="submit"
+                class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-crimson hover:bg-crimsonDark text-ivory font-bold text-sm shadow transition-colors"
+              >
+                <span>Per E-Mail absenden</span>
+              </button>
+              <button
+                type="button"
+                onclick="copyContactRequest()"
+                class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-2xl bg-ivorySand hover:bg-gold/20 border border-gold/45 text-espresso font-bold text-xs sm:text-sm transition-colors"
+              >
+                <span>Anfrage kopieren</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. FOOTER MIT IMPRESSUM & DATENSCHUTZ MODALS ==================== -->
+  <footer class="bg-espresso text-ivory/75 border-t border-gold/30 py-8 text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <p class="font-serif text-base font-bold text-goldWarm">VIET HAUS Restaurant · Rathausplatz 5 · D-52072 Aachen</p>
+        <p class="text-xs text-ivory/60 mt-1">Inhaber: Tuan Nguyen · Ohne Cookies, ohne Tracker &amp; ohne externe Schriftarten</p>
+      </div>
+
+      <div class="flex items-center gap-6">
+        <button type="button" onclick="openLegalModal('impressum')" class="hover:text-goldWarm underline underline-offset-4 py-2 transition-colors">
+          Impressum
+        </button>
+        <button type="button" onclick="openLegalModal('datenschutz')" class="hover:text-goldWarm underline underline-offset-4 py-2 transition-colors">
+          Datenschutzerklärung
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 9. IMPRESSUM & DATENSCHUTZ MODAL ==================== -->
+  <div id="legalOverlay" class="hidden fixed inset-0 z-50 bg-espresso/80 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle" onclick="handleLegalOverlayClick(event)">
+    <div class="w-full max-w-3xl bg-ivory text-espresso rounded-3xl border border-gold/60 shadow-2xl max-h-[86vh] flex flex-col overflow-hidden">
+      <div class="px-6 py-4 bg-crimsonDark text-ivory flex items-center justify-between border-b border-gold/40">
+        <h3 id="legalModalTitle" class="font-serif text-xl font-bold text-goldWarm">Rechtliche Hinweise</h3>
+        <button type="button" onclick="closeLegalModal()" class="p-2 rounded-xl bg-espresso/40 text-ivory hover:text-goldWarm" aria-label="Schließen">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="legalModalBody" class="p-6 overflow-y-auto space-y-4 text-sm leading-relaxed text-espresso/85"></div>
+      <div class="px-6 py-3.5 bg-ivorySand border-t border-gold/30 text-right">
+        <button type="button" onclick="closeLegalModal()" class="px-5 py-2.5 rounded-xl bg-crimson text-ivory font-bold text-sm">
+          Schließen
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT (100 % STATISCH, KEINE COOKIES, KEINE TRACKER) ==================== -->
+  <script>
+    // Vollständiges Gästebuch-Archiv (alle 52 Einträge aus dem Bestand)
+    const GUESTBOOK_ARCHIVE = [
+      { author: 'Da Rulez D', location: 'Köln Deutschland', date: 'Januar 26, 2015', year: '2015', text: '“frische authentische Küche….” …..ohne Geschmacksverstärker, liebevoll angerichtet, hohe Qualität, modernes Ambiente, sehr freundliche Bedienung, sehr leckere Vorspeisen (frisch gemacht)……gerne wieder!' },
+      { author: 'Henkmoody', location: 'Aachen', date: 'November 19, 2014', year: '2014', text: '“Essen gut, alles gut”!!! Das Essen ist deutlich besser, als es das Ambiente vermuten lässt. Die Currygerichte sind wirklich empfehlenswert, die Mittagskarte vielfältig.' },
+      { author: 'Stefan', location: 'Alsdorf', date: 'November 16, 2014', year: '2014', text: 'Sehr freundliches Personal!!! Ausgezeichnete und schnelle Küche, sowie leckere Weine. Alles Top!!!' },
+      { author: 'Helmut', location: '', date: 'Oktober 14, 2014', year: '2014', text: 'Wir waren heute zum ersten Mal im Viet- Haus, weil wir beruflich in Aachen zu tun hatten. Hervorragendes Preis-Leistungsverhältnis. Sehr freundliches Personal. Alles wurde rasch geliefert. Dazu Stoffservietten an einem Dienstag! Wo gibt es das? Dann noch heiße Erfrischungstüchlein! Und das Essen super garniert, habe sofort ein Foto davon gemacht, und natürlich super-lecker! Dickes Lob!' },
+      { author: 'Müller', location: 'Herzogenrath', date: 'Mai 09, 2014', year: '2014', text: 'Super toller Service! Leckeres Essen! Tolles Ambiente. Was will man mehr? Wir waren zu unserem Hochzeitstag dort und wir fanden es ganz toll.' },
+      { author: 'Claudia', location: 'Aachen Brand', date: 'Mai 04, 2014', year: '2014', text: 'Heute haben wir den Geburtstag von unserem Sohn mit unseren Freunden gefeiert und sind sehr zufriedend mit alles. Sehr feines gegessen, mehr als genug bekommen, sehr nette Bedienung mit grossartigen Überraschung. Wir kommen zurück sicher nochmals! Alles Gute und vielen Dank' },
+      { author: 'Schmidt', location: 'Düsseldorf', date: 'Oktober 19, 2013', year: '2013', text: 'Wir waren vollends begeistert von diesem Lokal. Die Bedienungen freundlich, ein gelungenes Ambiente und vor allem sehr gutes Essen…. Der Rindfleisch-Salat als auch die Suppen zeigten die Qualität der Küche und auch der Hauptgang, allesamt Nudelgerichte mal mit Hühnefleisch, Fleisch oder Fisch, hatten eine Geschmacksvielfalt wie man es nicht überall findet. Weiter so !' },
+      { author: 'Claudia Bolz', location: '', date: 'August 21, 2013', year: '2013', text: 'Also ich muß schon sagen, dass nicht nur der Laden sehr schön geworden ist, sondern auch wirklich das Preis & Leistungsverhältnis einzigartig ist. Zum Essen kann ich nur sagen:SENSATIONELL!!Frisch, lecker, Auch der Wein traf genau auf den Nerv, passte wunderbar. und DICKES LOB der Chef betreute uns sehr freundlich, Super Koch! Es war ein rundrum gelungener Geburstag Abend !!!! Süßer Familienbetrieb. Grüße Claudia und Familie' },
+      { author: 'Uwe Bless', location: '', date: 'August 12, 2013', year: '2013', text: 'Wir haben hier zu Abend gegessen und waren zufrieden. Dieses Lokal bietet hervorragende vietnamesische Spezialitäten in allen Variationen! Das Essen ist frisch zubereitet, toll angerichtet, in allen Schärfegraden erhältlich, viele Fleischsorten zur Auswahl und sehr lecker!!! Das Personal betreute uns sehr freundlich und kompetentist. Man fühlt sich schon beim Betreten des Lokals wohl! Man sollte reservieren um einen Platz zu bekommen.' },
+      { author: 'Claudia Hauten', location: '', date: 'August 05, 2013', year: '2013', text: 'Ich war schon ein paar mal Essen im VietHaus und muss sagen: LECKEEER! Egal was man bestellt, es schmeckt immer köstlich. Sehr zu empfehlen: das gebackene Eis. Traumhaft!!! Was mir sehr gut gefällt ist, Schön Sommer-Terasse ,man kann sich super unterhalten und es ist echt entspannend nach einem stressigen Arbeitstag dort zu essen. Also wenn ich Wellness brauche, gehe ich ins VietHaus. Macht auf jeden Fall weiter so, liebes Team!!! Claudia-martina-Vera-Petra' },
+      { author: 'UDO Reihner', location: '', date: 'August 03, 2013', year: '2013', text: 'Wir möchten und für das tolle Essen und Ambiente bedanken. Wir konnten den Abend in relaxter Atmosphäre mit Essen à la carte starten. Ihr bemühter aber unaufdringlicher Service sind vorbildlich. Grüßen UReihne' },
+      { author: 'Fam. Rudorf', location: '', date: 'August 01, 2013', year: '2013', text: 'Wir waren schon zum wiederholten Male in diesem kleinen aber feinen Restaurant essen. Es ist immer wieder eine tolle Atmosphäre. Der Koch versteht sein Handwerk und der Chef mit der Service sind 1A. Die Vietnamesische Vorspeisenplatte ist der Hit!! Aber auch alles andere schmeckt frisch und lecker!! Weiter so!' },
+      { author: 'Christopher', location: 'Eschweiler', date: 'Juni 20, 2013', year: '2013', text: 'Wir waren 7 pers.vorwoche am Sam.14.06 bei Ihnen gewessen.ich muss unsere Meinung abgeben. Zu bemerken ist zunächst der sehr persönliche und immer freundliche Service der Besitzer, sowie deren Mitarbeiter. Hier hat man sofort das Gefühl, Gast zu sein. Die abendkarte umfasst mehr als 25 Gerichte, so daß für jeden Geschmack etwas passendes dabei sein sollte. Die Preise sind moderat günstig, da die Portionen aber mehr als ausreichend groß sind, kann man wohl uneingeschänkt von günstigen Preisen reden, was natürlich zu Spitzenzeiten dazu führt, daß das Restaurant gut besucht ist. Trotzdem gab es nie Wartezeiten von mehr als 10 Minuten, ebenso wie Vorspeise (die Suppen sind eigentlich Pflicht, trotz Hauptgericht, so lecker !) und Hauptgericht immer abfolgend serviert wurde. Besonder der Besitzer sehr Empfehlung getränke ( Limetten Saft – Vietname Kaffe – Eiscrème Espresso – Wein )….Mein Familie kommen gern wieder!' },
+      { author: 'Fieberkurve', location: 'Aachen', date: 'Juni 11, 2013', year: '2013', text: 'Wo der Zufall einen hinführt. War zum Mittagstisch hier. Sehr guter Service. Empfang mit heissem Handtuch zum Hände pflegen, Stoffservierten… Das Essen war sowohl von der Menge, der Qualität, des Geschmacks als auch von der Optik ausgezeichnet. Schade, dass meine Arbeitsstätte zu weit weg von hier ist. Ich wäre sonst regelmässig hier.' },
+      { author: 'S. Bannow', location: 'Würselen', date: 'Mai 04, 2013', year: '2013', text: 'ich möchte mich auf diesem Wege nochmal ganz Doll bedanken! Wir haben Freitagmittag den 51. Geburtstag gefeiert. Das Essen war wirklich sehr gut und hat uns allen zusammen uneingeschränkt super gefallen! Meine Schwester hatte einen tollen Tag an den sie sich noch lange erinnern wird. Besondere sehr aufmerksamen von Service Dafür sage ich Danke.' },
+      { author: 'Herr Goossens', location: '', date: 'April 26, 2013', year: '2013', text: 'Sehr gut gegessen und sehr freundlich bedient. Wir werden hier absolut wieder kommen!' },
+      { author: 'Ulrike', location: 'Aachen', date: 'April 23, 2013', year: '2013', text: 'Habe durch meine Eltern Ihr Restaurant kennen gelernt; Ambiente + Atmosphäre + Ober Kellner sehr Freundlich spricht sehr an + Küche ist hervorragend – man fühlt sich wohl. Jetzt verstehe ich auch, dass das VietHaus so viele Stammgäste + Freunde hat. Komme bestimmt wieder!' },
+      { author: 'Schmidt', location: 'Hamburg', date: 'März 04, 2013', year: '2013', text: 'Wir waren jetzt schon 2 mal dort und jedes mal war es ein Traum gleiche Qualitatät, einfach super! Wir verbrachten erkennen das Hühnchen und Ente mit Erdnuss Soße, einfach Top! Service super freundlich und niedlich klein!!! KLASSE' },
+      { author: 'Sabrina', location: 'Aachen', date: 'Februar 05, 2013', year: '2013', text: 'Wir waren bereits mehrfach bei Ihnen Essen, und es war sehr lecker. Alles hochwertige und gute Produkte und alles sehr authentisch. Vielen Dank!' },
+      { author: 'Lukas', location: 'Aachen', date: 'Januar 03, 2013', year: '2013', text: 'Sehr schön von Silveter 2012. Viethaus-Silveter 2012' },
+      { author: 'Detlev Haamann', location: 'Herzogenrath', date: 'Januar 02, 2013', year: '2013', text: 'Sehr freundlicher Empfang und Bedienung. Sehr gutes Essen mit frischem Gemüse und frischen Champignons (keine Dosenware)! Wir werden wieder kommen……………. ' },
+      { author: 'Fa. Bosch Access Systems GmbH', location: 'Aachen', date: 'Dezember 14, 2012', year: '2012', text: 'Am 30. November hatten wir mit 32 Kolleginnen / Kollegen unsere diesjährige Weihnachtsfeier im Viet-Haus. Wie von früheren privaten Besuchen gewohnt, war auch in diesem großen Rahmen nichts auszusetzen. Das Essen war absolut frisch zubereitet und sehr delikat. Insbesondere die gebratene Ente mit Curry-Sauce ist immer wieder ein Erlebnis. Der Service war gewohnt aufmerksam und zurückhaltend. Da wir ein Buffet bestellt hatten, wurde auch immer rechtzeitig und ausreichend nachgelegt, so daß wir auch in diesem Punkt sehr zufrieden waren. Nicht zuletzt das gemütliche Ambiente des Restaurants trug dazu bei, daß wie einen sehr harmonischen, genußvollen und angenehmen Abend im Viet-Haus verbracht haben. Obwohl wir bereits um 19:00 Uhr begonnen hatten, waren wir die Letzten, die das Restaurant gegen 23:30 Uhr verließen. Besser geht es kaum! Vielen Dank und Kopliment an das gesamte Team!' },
+      { author: 'Kevin Luwig', location: 'Aachen', date: 'November 06, 2012', year: '2012', text: 'Wir waren am Sonnstag bei ihnen gewesen.Beim Betreten des Restaurants positiv überrascht, sieht sehr nett aus.Kellner sind alle sehr freundlich” professionell”und Geschmackvoll asiatisch eingerichtetes Lokal, relatv groß. Aufmerksamer Service der typisch für Vietnam eher zurückhaltend ist und genaue Auskünfte zum Essen und der vietnamesischen Küche geben kann. Gemischtes Publikum..Das essen sehr authentisch und geschmacklich Super, sehr empfehlenswert. Nicht billig aber Preis-Leistung für die gebotene Qualität gut bis sehr gut. Wer die klassische vietnamesische Küche jenseits der Asia kennenlernen will, ist hier genau richtig.' },
+      { author: 'Dr. Doris Kurbenhaller', location: 'Aachen', date: 'Okt 30, 2012', year: '2012', text: 'Wir an einem Freitag Abend reserviert hatten,den Laden habe ich durch Zufall entdeckt. Ich bin ein Fan der vietnamesischen Küche und wurde hier bezüglich des Essens tatsächlich nicht enttäuscht! Die Speisen sind lecker und man sieht, dass der Koch die Speisen mit sehr viel Liebe zubereitetzauberte die Bedienung im vollbesetzten . Das Essen kam zügig und schmeckte hervorragend. Die Speisen waren mit allerlei frischen Gemüsen und Blüten garniert und waren somit auch für das Auge ein Genus. Besondern der Ober war sehr Freundlich, Sympathische und aufmerksam… Vielen Dank für gelungenen Abend' },
+      { author: 'Peter', location: 'Aachen', date: 'Okt 28, 2012', year: '2012', text: 'Sehr lecker' },
+      { author: 'Sara', location: 'Aachen', date: 'September 11, 2012', year: '2012', text: 'Mein Lieblingsrestaurants in Aachen! Bin fast jede Woche einmal im VietHaus – das Essen ist jedesmal hervorragend. In dem gemütlichen Ambiente kann man stundenlang sitzen. Das Restaurant ist nicht das größte, ab Donnertag und für das Wochenende sollte man besser einen Tisch bestellen. Preislich finde ich das VietHaus vollkommen angemessen, Parkplätze sind auch leicht zu finden, alles in allem – 5 Sterne!' },
+      { author: 'Boser', location: '', date: 'Juli 31, 2012', year: '2012', text: 'Ein sehr gepflegtes Restaurant mit sehr gutem Essen und freundlicher und zügiger Bedienung.Die Speisekarte ist sehr umfangreich und die Qualität der Speisen Top. Wir hatten nichts auszusetzen und kommen sehr gerne wieder. Weiter so!!!' },
+      { author: 'Fa. Müller', location: 'Aachen', date: 'Juli 29, 2012', year: '2012', text: 'Mittlerweile ist Viethaus unser Lieblingsrestaurant in Aachen ! Das Essen ist sehr lecker, die Ambiente genau richtig und die freundliche lockere Bedienung ist der Hauptgrund warum wer immer wieder hingehen. Der Besitzer begrüßt die Gäste persönlich und verabschidete sich auch persönlich. Super Viethaus-Restaurant !' },
+      { author: 'Anja Crumbach', location: 'Eschweiler', date: 'Mai 19, 2012', year: '2012', text: 'Ich habe lange nicht mehr so lecker asiatisch mit meine Mutter gegessen. Der Oberkellner ist sehr freundlich und zuvorkommend, die Gerichte frisch und das Restaurant ist sehr schick und modern aufgemacht.' },
+      { author: 'Hoekdne', location: 'Heerlen', date: 'Mai 19, 2012', year: '2012', text: 'Sehr aromatische, delikate speisen zu angemessenen preisen. Aufgepasst: Das Lokal immer gut Besucht ist. Am Besten rechtzeitig reservieren. Und lobt an der Nette Kellner immer schön anziehen,sehr gut Empfehlen bei Getränken-Essen' },
+      { author: 'Dirk & Karin', location: '', date: 'April 11, 2012', year: '2012', text: 'Hallo VietHaus, Mein Familie war OsternMontag bei Ihnen gewessen,ein Schöne blitz, alle Tisch war liebevoll Dekoriert, das Essen hat sehr gut geschmeckt. Vom Service waren wir angetan, so freundlich und so aufmerksam. Danke Ihre Teams' },
+      { author: 'D. Kräfensteiner', location: '', date: 'April 10, 2012', year: '2012', text: 'ich habe am Freitag in kleinem Kreis meinen Geburtstag bei ihnen gefeiert,hat man den Tisch wunderschön Wasser Gläser–Wein Gläser dekoriert und wunderschön Überraschung Dessert +Song nach dem essen,habe mich ganz besonders gefreut. Aber vorher das fantastische Essen durch Empfehlung von dem Kellner und Die wunderbar freundliche Bedienung – ich bin begeistert! Und ich werde sicher bald wiederkommen!!' },
+      { author: 'Rudi-Sandra Jünkern', location: 'Düsseldorf', date: 'April 10, 2012', year: '2012', text: 'Liebes ViethausTeam! Wir waren positivst von der excellenten Küche, dem wunderschönen Ambiente und der freundlichen zuvorkommenden Bedienung überrascht. Wir empfehlen Sie auf alle Fälle weiter und hoffen jedoch dass wir trotzdem immer wieder einen Tisch bei Ihnen finden werden. Macht weiter so – wir freuen uns auf ein baldiges Wiedersehen.' },
+      { author: 'Peter und Alexandra', location: 'Aachen', date: 'April 09, 2012', year: '2012', text: 'Was will man da noch lange erzählen? – ein wunderschöner Abend mit einem perfekten Menü und herzlichster Bedienung…und Frohe Ostern' },
+      { author: 'Stephan-Moni & Edith', location: '52146 Würselen', date: 'April 08, 2012', year: '2012', text: 'Lieber Luka, wir sind gestern bei Ihnen gegessen. möchte ich mich nochmal bedanken für den kulinarischen Genuss. Ihr habt ein wunderschönes Restaurant, klasse Service, super plaudern, trotzdem verbringen Zeit mit uns, ohne aufdringlich zu werden und geniales Essen. Wir kommen wieder! Lieb´s Grüße, Monika, Stephan und Edith' },
+      { author: 'tatjana', location: 'Aachen', date: 'April 01, 2012', year: '2012', text: 'Mein Mann und ich waren gestern Abend bei euch im Restaurant und das Essen war wirklich großartig. Wir kommen garantiert noch einmal wieder und werden euch ganz bestimmt noch ganz oft weiterempfehlen! Apropos! Danke nette Oberkellner bei uns Bedienung, Leider vergessen wir sein Name zu fragen …….' },
+      { author: 'Giudo van Graf', location: 'Kerkrade', date: 'März 04, 2012', year: '2012', text: 'Wir waren Gestern Abend in dem wundervollen VietHaus-Restaurant Es war grandios!!! Das Essen und Kaffee Viethaus ein echtes Gedicht. Tollen Service bei Ihnen.' },
+      { author: 'J. Linddorf', location: 'Bonn', date: 'März 03, 2012', year: '2012', text: 'Hallo Fa.Do, wir waren mit unsrer Tochter an bei euch.Geburtstag Freiern…wow..waren total begeistert, vom Ambiente, vom netten Chef und ebenso nettem Personal….das Essen war so gut, dass wir in März nochmals zu Wiederholungstätern Und ganz wichtig: es hat unsrer Tochter geschmeckt und soll ich mal was verraten? Kaffee von euch ( Vietnam ).Liebe Grüße und weiter so ) TAKE ONE' },
+      { author: 'Jochen Pechmann', location: 'Aachen', date: 'Februar 28, 2012', year: '2012', text: 'Wir haben uns bei Euch sehr wohl gefühlt. Die Bedienung war auffallend freundlich und kompetent im Servicebereich. Das Essen war vorzüglich. Der vietnamesische Kaffee war mit den interessanten Informationen dazu herausaragend gut. Wir kommen mit der ganzen Familie wieder. PS.: auch der Hund hat sich wohlgefühlt.' },
+      { author: 'Nadja K.', location: '', date: 'Februar 27, 2012', year: '2012', text: 'Tolles Essen, tolle Bedienung, toller vietnamesischer Kaffee,….toller Abend:-)' },
+      { author: 'Fa. Müller', location: 'Aachen', date: 'Januar 20, 2012', year: '2012', text: 'Gestern waren wir zum 1. Mal bei Euch. Das Essen war sehr lecker. Das Personal sehr freundlich und aufmerksam. Wir kommen bestimmt wieder. Macht weiter so!!' },
+      { author: 'Eugen Ewig', location: 'Würselen', date: 'November 08, 2011', year: '2011', text: 'Nach meinen über 50 Aufenthalten in Asien glaube ich die asiatische Küche ein wenig zu kennen. Die hier gebotenen Speisen sind von vorzüglicher Qualität. Die Bedienung freundlich. Das Preis-/Leistungsverhältnis ist sehr gut. Immer gerne wieder, Eugen Ewig' },
+      { author: 'R. Meyer', location: 'Würselen', date: 'August 26, 2011', year: '2011', text: 'Hey Hr. Lucas, War mal Gestern Abend mit Frau bei euch essen… Dickes Lob an die nette Bedienung und danke für die Tips, es war köstlich.Kann es nur jedem bedienungslos empfehlen…lecker. Das Preis-leistung verhältnis ist sehr gut .super 5 sterne würde ich sagen.' },
+      { author: 'Bettina Remmert', location: 'Vaals', date: 'August 24, 2011', year: '2011', text: 'Nicht nur sehr gutes Essen, sondern wirklich freundliches Personal. Wir fühlen uns wie zu Hause sehr gemütlich, und kennen mittlerweile auch der Kellner sehr gut. Er kommt und plaudern, und verbringen viel Zeit mit uns, ohne aufdringlich zu werden. Die Enter mit Rind und Hähnchenfilet, ich habe nirgends Besseres gegessen! und es gibt Parkplätze Überall. Ich glaube Ambiente, Freundlichkeit und Professionalität gehören genau so viel zur Erfahrung im Restaurant wie gutes Essen. Wenn einer dieser Komponenten total fehlschlägt, ist das gesamte Erlebnis ruiniert. Das Personal von Viethaus schafft aber alles mit Harmonie und Engagement, und jedes Besuch ist eine echte Freude. Wir haben nie Probleme mit dem Essen gehabt. Es ist aber schwer, wenn man etwas entdeckt hat dass einem wirklich gefällt, irgendwas anderes auszuprobieren.' },
+      { author: 'Schaffrath', location: 'Übach-Palenberg', date: 'August 17, 2011', year: '2011', text: 'Das Viethaus-Richterich ist eines der besten Restaurants die ich kenne. Das Essen ist einfach klasse, die Atmosphäre ist super und die Inhaber sind super nett. Man wird herzlich empfangen und alles wird frisch gekocht und zubereitet. wir waren sehr zufrieden und kommen wieder.' },
+      { author: 'Hans en Carietha', location: 'Bocholtz', date: 'August 07, 2011', year: '2011', text: 'Een echte aanrader. Vriendelijke bediening, eten vers en smakelijk serveerd. Voor herhaling vatbaar.' },
+      { author: 'Staggo Jolanda Wim', location: 'Sittard Nederland', date: 'August 01, 2011', year: '2011', text: 'Gisteren (30-07) op advies het VietHaus bezocht. We hebben in een relaxte sfeer heerlijk gegeten en gedronken. De bediening en de adviezen waren professioneel en doordacht. Een echte aanrader. We komen zeker terug.' },
+      { author: 'Sonja und Claudia', location: 'km hinter Hamburg', date: 'Juli 24, 2011', year: '2011', text: 'Liebe Familie Do (Viethaus-Restaurant),wir waren zum CHIO und dabei haben wir Euch entdeckt. Wir sind so liebevoll zu später Stunde empfangen worden ,nachdem es nach 22 Uhr als die Prüfung zu ende war nur noch Pommes beim CHIO gab. Und das Essen war sooooooo lecker.Wir haben uns so wohl gefühlt das wir auch gleich am nächsten Tag wieder gekommen sind. Und unser Menü am Abschidsabend Sonntag war herlich. Gerne kommen wir nächstes Jahr wieder!!!!!!! Viele Grüße und alles Gute von Sonja Thies und CLaudia Koecher' },
+      { author: 'Stollen Stefan', location: 'Aachen', date: 'Juli 15, 2011', year: '2011', text: 'Das Restaurant macht optisch eher den Eindruck eines “Durchschnitts-Asiaten”, was aber nicht von einem Besuch abhalten sollte. Die Gerichte sind alle frisch zubereitet, gut gewürzt und großzügig portioniert. Die Karte hat eine tolle Auswahl an vietnamischer Küche. Der Service ist sehr zuvorkommend und freundlich, selbst wenn man nicht reserviert hat. Das Preis-Leistungs-Verhältnis ist insgesamt hervorragend. In jedem Fall reservieren, da das restaurant nur ca. 14 Tische hat und immer sehr gut besucht ist' },
+      { author: 'Udo Meueter', location: 'Aachen', date: 'Juli 15, 2011', year: '2011', text: 'Oft schon sind wir an dem von außen recht unscheinbaren Restaurant vorbeigelaufen, doch vor kurzem entschlossen wir uns, es nun endlich mal zu probieren. Wir wurden nicht enttäuscht. Im Gegenteil, von innen ein kleines Paradies, fühlt man sich gleich wohl in dem gemütlich eingerichteten Speiseraum. Die Bedienung war sehr freundlich und aufmerksam. Gewählt haben wir ein Menü mit vier Fleischsorten für 2 Personen mit Suppe vorab und Nachtisch . Beim Hauptgericht gab es Lamm, Hühnchen süß-sauer, gebratenes Rindfleisch und Ente. Interessant fand ich auch die Gem. Vorspeiss für 2 Per, die am Nachbartisch bestellt wurden (Tipp für Familien). Eine Reservierung kann nicht schaden, da das Restaurant abhängig vom Wochentag recht gut besucht ist.' },
+      { author: 'Stefani – Ute-Sabine Steinberg', location: 'Aachen', date: 'Juni 30, 2011', year: '2011', text: 'gerne möchte ich unsere Begeisterung für Ihre Viethaus Küche – selten haben wir so gut gewürzt, schmackhaft und auch leicht gegessen. Obwohl ich persönliche oft nur geringe Mengen schaffe, habe ich beim Viethaus immer gut “zugeschlagen” – ohne dieses unangenehme Völlegefühl. Ich führe das auf die excellente Zubereitung der Speisen zurück. Ich habe nirgends bisher ein vergleichbares vietnamesisches Restaurant gefunden. Auch die Vorspeisen: ein frischer Genuss, den wir sonst nirgends in vergleichbarere Weise kennen lernen durften – wie alles, was wir probiert haben, sehr zu empfehlen. Vielen lieben Dank für die Bedienung! freundlich und so aufmerksam von Chef de rant Merci Luca Trac' },
+      { author: 'Prof. Lindenberg', location: 'Aachen', date: 'Juni 21, 2011', year: '2011', text: 'Das beste Restaurant in Aachen-Richterich! Man muss hier gegessen haben, sehr frisch und neue Geschmacksrichtungen, die Einrichtung sehr gemütlich und Elegant, das Essen wirklich frisch und authentisch. Wir werden weiter empfehlen' },
+      { author: 'Karin-Heidi-Klaus-Udo', location: 'Herzogenrath', date: 'Juni 21, 2011', year: '2011', text: 'Es hat sehr gut geschmeckt! Die Bedienung war schnell und freundlich. Vielen Dank für das gute Essen und den schönen Abend.' },
+      { author: 'Odett Abbardin', location: 'Laurensberg', date: 'Juni 19, 2011', year: '2011', text: 'Der Tisch war liebevoll gedeckt, das Essen hat sehr gut geschmeckt. Vom Service waren wir angetan, so freundlich und so aufmerksam. So was essen wir nicht alle Tage, wir kommen wieder, keine Frage! Dank Luka…' }
+    ];
+
+    let archiveYearFilter = 'Alle';
+    let archiveSearchTerm = '';
+
+    // Live-Öffnungszeiten-Status: Di–So 11:00–15:00 & 17:30–23:00 Uhr, Mo Ruhetag (außer Feiertage)
+    function updateOpeningHoursBadge() {
+      const dot = document.getElementById('statusDot');
+      const text = document.getElementById('statusText');
+      if (!dot || !text) return;
+
+      try {
+        const now = new Date();
+        const parts = new Intl.DateTimeFormat('en-GB', {
+          timeZone: 'Europe/Berlin',
+          weekday: 'short',
+          hour: '2-digit',
+          minute: '2-digit',
+          hour12: false
+        }).formatToParts(now);
+
+        const dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+        const dayStr = parts.find(p => p.type === 'weekday')?.value || 'Tue';
+        const hour = parseInt(parts.find(p => p.type === 'hour')?.value || '12', 10);
+        const minute = parseInt(parts.find(p => p.type === 'minute')?.value || '0', 10);
+
+        const day = dayMap[dayStr];
+        const mins = hour * 60 + minute;
+
+        const lunchStart = 11 * 60;       // 11:00
+        const lunchEnd = 15 * 60;         // 15:00
+        const dinnerStart = 17 * 60 + 30; // 17:30
+        const dinnerEnd = 23 * 60;        // 23:00
+
+        if (day === 1) {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-crimson';
+          text.textContent = 'Montag Ruhetag (außer Feiertage) · Di ab 11:00 Uhr geöffnet';
+          return;
+        }
+
+        if (mins >= lunchStart && mins < lunchEnd) {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-600 animate-pulse';
+          text.textContent = 'Jetzt geöffnet · Mittagstisch bis 15:00 Uhr';
+        } else if (mins >= dinnerStart && mins < dinnerEnd) {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-emerald-600 animate-pulse';
+          text.textContent = 'Jetzt geöffnet · Heute bis 23:00 Uhr';
+        } else if (mins < lunchStart) {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-gold';
+          text.textContent = 'Öffnet heute um 11:00 Uhr';
+        } else if (mins >= lunchEnd && mins < dinnerStart) {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-gold';
+          text.textContent = 'Nachmittagspause · Ab 17:30 Uhr wieder geöffnet';
+        } else {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-crimson';
+          text.textContent = day === 0
+            ? 'Geschlossen · Montag Ruhetag (Di ab 11:00 Uhr)'
+            : 'Geschlossen · Morgen ab 11:00 Uhr geöffnet';
+        }
+      } catch (err) {
+        dot.className = 'w-2.5 h-2.5 rounded-full bg-gold';
+        text.textContent = 'Di–So 11:00–15:00 & 17:30–23:00 Uhr · Mo Ruhetag';
+      }
+    }
+
+    // Gästebuch-Archiv rendern & filtern
+    function renderGuestbookArchive() {
+      const grid = document.getElementById('guestbookEntriesGrid');
+      const countEl = document.getElementById('gbTotalCount');
+      if (countEl) countEl.textContent = GUESTBOOK_ARCHIVE.length;
+      if (!grid) return;
+
+      const q = archiveSearchTerm.trim().toLowerCase();
+      const filtered = GUESTBOOK_ARCHIVE.filter(entry => {
+        const matchYear = archiveYearFilter === 'Alle' || entry.year === archiveYearFilter;
+        const matchText = !q ||
+          entry.author.toLowerCase().includes(q) ||
+          entry.location.toLowerCase().includes(q) ||
+          entry.text.toLowerCase().includes(q) ||
+          entry.date.toLowerCase().includes(q);
+        return matchYear && matchText;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '<p class="text-sm text-espresso/70 col-span-full py-6 text-center">Keine Gästebuch-Einträge für diesen Suchbegriff gefunden.</p>';
+        return;
+      }
+
+      grid.innerHTML = filtered.map(entry => {
+        const authorLabel = entry.location ? `${entry.author} · ${entry.location}` : entry.author;
+        return `
+          <article class="rounded-2xl bg-white border border-gold/30 p-5 shadow-sm flex flex-col justify-between">
+            <p class="text-sm text-espresso/85 leading-relaxed">${entry.text}</p>
+            <div class="mt-4 pt-2.5 border-t border-gold/20 flex items-center justify-between gap-2 text-xs">
+              <strong class="font-serif text-crimsonDark">${authorLabel}</strong>
+              <span class="text-espresso/55 shrink-0">${entry.date}</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function toggleGuestbookArchive() {
+      const body = document.getElementById('guestbookArchiveBody');
+      const btn = document.getElementById('toggleArchiveBtn');
+      if (!body || !btn) return;
+      const isHidden = body.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', String(!isHidden));
+      btn.textContent = isHidden ? 'Alle Gästebuch-Einträge anzeigen' : 'Gästebuch-Archiv einklappen';
+      if (!isHidden) {
+        renderGuestbookArchive();
+      }
+    }
+
+    function setArchiveYear(year) {
+      archiveYearFilter = year;
+      document.querySelectorAll('.year-pill').forEach(btn => {
+        const active = btn.getAttribute('data-year-btn') === year;
+        btn.className = active
+          ? 'year-pill px-3 py-1.5 rounded-xl text-xs font-bold bg-crimson text-ivory'
+          : 'year-pill px-3 py-1.5 rounded-xl text-xs font-semibold bg-white text-espresso border border-gold/35';
+      });
+      renderGuestbookArchive();
+    }
+
+    function onArchiveSearch(val) {
+      archiveSearchTerm = val;
+      renderGuestbookArchive();
+    }
+
+    // Neuer Gästebuch-Eintrag
+    function toggleNewGuestbookForm() {
+      document.getElementById('newGuestbookPanel')?.classList.toggle('hidden');
+    }
+
+    function submitGuestbookEntry(e) {
+      e.preventDefault();
+      const author = (document.getElementById('gbAuthor')?.value || '').trim();
+      const city = (document.getElementById('gbCity')?.value || '').trim();
+      const msg = (document.getElementById('gbMessage')?.value || '').trim();
+      const fb = document.getElementById('gbFeedback');
+      if (!author || !msg) return;
+
+      const subject = encodeURIComponent(`Neuer Gästebuch-Eintrag – ${author}`);
+      const body = encodeURIComponent(
+        `Neuer Gästebuch-Eintrag für das Viethaus Restaurant:\n\nName: ${author}${city ? ` (${city})` : ''}\nNachricht:\n${msg}`
+      );
+      if (fb) {
+        fb.textContent = 'Ihr E-Mail-Programm wird geöffnet, damit Ihr Eintrag an info@viethaus-restaurant.de gesendet werden kann.';
+        fb.classList.remove('hidden');
+      }
+      window.location.href = `mailto:info@viethaus-restaurant.de?subject=${subject}&body=${body}`;
+    }
+
+    function addLocalGuestbookPreview() {
+      const author = (document.getElementById('gbAuthor')?.value || '').trim();
+      const city = (document.getElementById('gbCity')?.value || '').trim();
+      const msg = (document.getElementById('gbMessage')?.value || '').trim();
+      const fb = document.getElementById('gbFeedback');
+      if (!author || !msg) {
+        if (fb) {
+          fb.textContent = 'Bitte geben Sie Ihren Namen und eine kurze Nachricht ein.';
+          fb.classList.remove('hidden');
+        }
+        return;
+      }
+
+      const now = new Date();
+      const formattedDate = now.toLocaleDateString('de-DE', { day: '2-digit', month: 'long', year: 'numeric' });
+      GUESTBOOK_ARCHIVE.unshift({
+        author,
+        location: city,
+        date: formattedDate,
+        year: String(now.getFullYear()),
+        text: msg
+      });
+
+      const body = document.getElementById('guestbookArchiveBody');
+      if (body && body.classList.contains('hidden')) {
+        toggleGuestbookArchive();
+      } else {
+        renderGuestbookArchive();
+      }
+
+      if (fb) {
+        fb.textContent = 'Ihr Eintrag wurde oben im Gästebuch-Archiv als Vorschau ergänzt!';
+        fb.classList.remove('hidden');
+      }
+    }
+
+    // Kontakt- & Reservierungsformular
+    function copyTextToClipboard(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      let copied = false;
+      try {
+        copied = document.execCommand('copy');
+      } catch (err) {
+        copied = false;
+      } finally {
+        document.body.removeChild(ta);
+      }
+      return copied;
+    }
+
+    function buildContactText() {
+      const name = (document.getElementById('contactName')?.value || '').trim();
+      const phone = (document.getElementById('contactPhone')?.value || '').trim();
+      const dateRaw = document.getElementById('contactDate')?.value || '';
+      const time = (document.getElementById('contactTime')?.value || '').trim();
+      const guests = (document.getElementById('contactGuests')?.value || '').trim();
+      const message = (document.getElementById('contactMessage')?.value || '').trim();
+
+      if (!name || !phone || !message) {
+        return { ok: false, error: 'Bitte füllen Sie Name, Telefonnummer und Ihre Nachricht aus.' };
+      }
+
+      let dateFmt = dateRaw;
+      if (dateRaw && dateRaw.includes('-')) {
+        const [y, m, d] = dateRaw.split('-');
+        dateFmt = `${d}.${m}.${y}`;
+      }
+
+      const lines = [
+        'Anfrage über die Website – Viethaus Restaurant (Rathausplatz 5, Aachen)',
+        '',
+        `Name: ${name}`,
+        `Telefon: ${phone}`,
+        dateFmt ? `Wunschdatum: ${dateFmt}` : null,
+        time ? `Uhrzeit: ${time}` : null,
+        guests ? `Personenzahl: ${guests}` : null,
+        '',
+        'Nachricht:',
+        message
+      ].filter(Boolean);
+
+      return { ok: true, name, text: lines.join('\n') };
+    }
+
+    function showContactNotice(msg, isError) {
+      const box = document.getElementById('contactFeedback');
+      if (!box) return;
+      box.className = isError
+        ? 'rounded-2xl p-3.5 text-xs sm:text-sm bg-red-50 text-red-900 border border-red-200'
+        : 'rounded-2xl p-3.5 text-xs sm:text-sm bg-ivorySand text-crimsonDark border border-gold/45';
+      box.textContent = msg;
+      box.classList.remove('hidden');
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const data = buildContactText();
+      if (!data.ok) {
+        showContactNotice(data.error, true);
+        return;
+      }
+      showContactNotice('Ihr E-Mail-Programm wird geöffnet. Für kurzfristige Reservierungen erreichen Sie uns telefonisch unter 0 241 / 55 97 96 70.', false);
+      const subject = encodeURIComponent(`Anfrage / Reservierung Viethaus – ${data.name}`);
+      const body = encodeURIComponent(data.text);
+      window.location.href = `mailto:info@viethaus-restaurant.de?subject=${subject}&body=${body}`;
+    }
+
+    function copyContactRequest() {
+      const data = buildContactText();
+      if (!data.ok) {
+        showContactNotice(data.error, true);
+        return;
+      }
+      if (copyTextToClipboard(data.text)) {
+        showContactNotice('Ihre Anfrage wurde in die Zwischenablage kopiert.', false);
+      }
+    }
+
+    // Mobile Navigation
+    function toggleMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const btn = document.getElementById('mobileNavBtn');
+      if (!drawer || !btn) return;
+      const hidden = drawer.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', String(!hidden));
+    }
+
+    function closeMobileNav() {
+      const drawer = document.getElementById('mobileNavDrawer');
+      const btn = document.getElementById('mobileNavBtn');
+      if (drawer) drawer.classList.add('hidden');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+
+    // Impressum & Datenschutz Modals
+    function openLegalModal(type) {
+      const overlay = document.getElementById('legalOverlay');
+      const title = document.getElementById('legalModalTitle');
+      const body = document.getElementById('legalModalBody');
+      if (!overlay || !title || !body) return;
+
+      if (type === 'impressum') {
+        title.textContent = 'Impressum';
+        body.innerHTML = `
+          <p><strong>Viethaus Restaurant</strong><br>
+          Rathausplatz 5<br>
+          D-52072 Aachen</p>
+
+          <p><strong>Inhaber:</strong> Tuan Nguyen</p>
+
+          <p><strong>Kontakt:</strong><br>
+          Telefon: 0 241 / 55 97 96 70<br>
+          Telefax: 0 241 / 55 97 96 72<br>
+          Handy: 0 152 / 340 55 669<br>
+          E-Mail: info@viethaus-restaurant.de</p>
+
+          <p><strong>Aufsichtsbehörde &amp; Umsatzsteuer:</strong><br>
+          Zuständige Aufsichtsbehörde: Gewerbeamt Stadt Aachen<br>
+          Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: wird nachgetragen, bitte telefonisch erfragen</p>
+
+          <hr class="border-gold/30 my-4">
+
+          <h4 class="font-serif font-bold text-espresso text-base">Haftungsausschluss</h4>
+
+          <p><strong>1. Inhalt des Onlineangebotes</strong><br>
+          Der Autor übernimmt keinerlei Gewähr für die Aktualität, Korrektheit, Vollständigkeit oder Qualität der bereitgestellten Informationen. Haftungsansprüche gegen den Autor, welche sich auf Schäden materieller oder ideeller Art beziehen, die durch die Nutzung oder Nichtnutzung der dargebotenen Informationen bzw. durch die Nutzung fehlerhafter und unvollständiger Informationen verursacht wurden, sind grundsätzlich ausgeschlossen, sofern seitens des Autors kein nachweislich vorsätzliches oder grob fahrlässiges Verschulden vorliegt. Alle Angebote sind freibleibend und unverbindlich. Der Autor behält es sich ausdrücklich vor, Teile der Seiten oder das gesamte Angebot ohne gesonderte Ankündigung zu verändern, zu ergänzen, zu löschen oder die Veröffentlichung zeitweise oder endgültig einzustellen.</p>
+
+          <p><strong>2. Verweise und Links</strong><br>
+          Bei direkten oder indirekten Verweisen auf fremde Webseiten („Hyperlinks“), die außerhalb des Verantwortungsbereiches des Autors liegen, würde eine Haftungsverpflichtung ausschließlich in dem Fall in Kraft treten, in dem der Autor von den Inhalten Kenntnis hat und es ihm technisch möglich und zumutbar wäre, die Nutzung im Falle rechtswidriger Inhalte zu verhindern. Der Autor erklärt hiermit ausdrücklich, dass zum Zeitpunkt der Linksetzung keine illegalen Inhalte auf den zu verlinkenden Seiten erkennbar waren. Auf die aktuelle und zukünftige Gestaltung, die Inhalte oder die Urheberschaft der verlinkten/verknüpften Seiten hat der Autor keinerlei Einfluss. Deshalb distanziert er sich hiermit ausdrücklich von allen Inhalten aller verlinkten/verknüpften Seiten, die nach der Linksetzung verändert wurden.</p>
+
+          <p><strong>3. Urheber- und Kennzeichenrecht</strong><br>
+          Der Autor ist bestrebt, in allen Publikationen die Urheberrechte der verwendeten Bilder, Grafiken und Texte zu beachten, von ihm selbst erstellte Bilder, Grafiken und Texte zu nutzen oder auf lizenzfreie Grafiken und Texte zurückzugreifen. Das Copyright für veröffentlichte, vom Autor selbst erstellte Objekte bleibt allein beim Autor der Seiten. Eine Vervielfältigung oder Verwendung solcher Grafiken und Texte in anderen elektronischen oder gedruckten Publikationen ist ohne ausdrückliche Zustimmung des Autors nicht gestattet.</p>
+        `;
+      } else {
+        title.textContent = 'Datenschutzerklärung';
+        body.innerHTML = `
+          <p><strong>1. Datenschutz auf einen Blick (keine Cookies, kein Tracking)</strong><br>
+          Diese Website ist als rein statische Informations- und Präsentationsseite gestaltet. Wir verwenden <strong>keine Cookies</strong>, <strong>keine Analyse- oder Tracking-Dienste</strong> (wie Google Analytics) und <strong>keine Social-Media-Plugins</strong>. Ein Cookie-Banner ist auf dieser Website daher nicht erforderlich.</p>
+
+          <p><strong>2. Verantwortliche Stelle</strong><br>
+          Viethaus Restaurant · Inhaber: Tuan Nguyen<br>
+          Rathausplatz 5 · D-52072 Aachen<br>
+          Telefon: 0 241 / 55 97 96 70 · E-Mail: info@viethaus-restaurant.de</p>
+
+          <p><strong>3. Hosting &amp; Server-Logfiles</strong><br>
+          Beim Aufruf dieser Website erhebt der Hosting-Anbieter technisch notwendige Verbindungsdaten (z. B. IP-Adresse, Datum und Uhrzeit des Zugriffs, Browsertyp), um die Sicherheit und Stabilität der Auslieferung zu gewährleisten (Art. 6 Abs. 1 lit. f DSGVO).</p>
+
+          <p><strong>4. Kontaktaufnahme, Reservierungen &amp; Gästebuch</strong><br>
+          Formulareingaben für Reservierungen, Veranstaltungsanfragen oder neue Gästebuch-Einträge werden nicht auf externen Datenbank-Servern gespeichert, sondern ausschließlich lokal im Browser für den Versand über Ihr eigenes E-Mail-Programm vorbereitet. Wenn Sie uns per E-Mail oder Telefon kontaktieren, verarbeiten wir Ihre Angaben zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Die Nutzung der im Impressum veröffentlichten Kontaktdaten durch Dritte zur Übersendung nicht ausdrücklich angeforderter Werbung ist nicht gestattet.</p>
+
+          <p><strong>5. Externe Links (Kartenansicht)</strong><br>
+          Verweise auf Google Maps und OpenStreetMap sind als normale ausgehende Links umgesetzt. Eine Datenübertragung an den jeweiligen Kartenanbieter erfolgt erst nach Ihrem aktiven Klick.</p>
+        `;
+      }
+
+      overlay.classList.remove('hidden');
+    }
+
+    function closeLegalModal() {
+      document.getElementById('legalOverlay')?.classList.add('hidden');
+    }
+
+    function handleLegalOverlayClick(e) {
+      if (e.target && e.target.id === 'legalOverlay') {
+        closeLegalModal();
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeLegalModal();
+      }
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      updateOpeningHoursBadge();
+      const countEl = document.getElementById('gbTotalCount');
+      if (countEl) countEl.textContent = GUESTBOOK_ARCHIVE.length;
+    });
+  </script>
+</body>
+</html>
